@@ -1,0 +1,3 @@
+Simple Tic Tac Toe game with MiniMax Algorithm.
+
+Midnight coding ...
